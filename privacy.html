@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Viral Camera</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 3rem auto; padding: 0 1.5rem; color: #1a1a1a; line-height: 1.7; }
+    h1 { font-size: 2rem; border-bottom: 2px solid #eee; padding-bottom: 0.5rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; color: #333; }
+    p, li { color: #444; }
+    ul { padding-left: 1.5rem; }
+    .meta { color: #999; font-size: 0.9rem; margin-bottom: 2rem; }
+    a { color: #0066cc; }
+    .footer-link { display: inline-block; margin-top: 3rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Viral Camera · Effective date: April 20, 2026 · Last updated: April 20, 2026</p>
+
+  <h2>1. Introduction</h2>
+  <p>Viral Camera ("we," "us," or "the app") is a mobile camera application that uses artificial intelligence to automatically edit raw phone footage into short-form videos for publishing to social platforms. This Privacy Policy explains what information we collect, how we use it, how we share it, and the choices you have. This policy applies to all users of the Viral Camera mobile app (iOS and Android) and the associated backend services.</p>
+
+  <h2>2. Information we collect</h2>
+  <p>We collect the following categories of information:</p>
+  <ul>
+    <li><strong>Account information.</strong> Email address and display name, collected via Firebase Authentication when you create an account.</li>
+    <li><strong>Video content you upload.</strong> Raw video files you record in the app and submit for AI processing. Stored in Google Cloud Storage and automatically deleted 7 days after the job completes.</li>
+    <li><strong>Processing metadata.</strong> Non-identifying data derived from your videos during AI analysis (scene descriptions, motion scores, suggested captions). Used only to produce the edited output.</li>
+    <li><strong>Platform access tokens.</strong> When you connect your TikTok account to publish videos, we store your OAuth access and refresh tokens (encrypted at rest) so the app can post on your behalf, only at your explicit per-video command.</li>
+    <li><strong>Diagnostic data.</strong> Crash reports, performance metrics, and anonymized usage events (e.g., button taps, error codes). Collected via Sentry and Google Cloud Logging. No video content is ever included in diagnostic data.</li>
+  </ul>
+  <p>We do <strong>not</strong> collect: contact lists, device location (unless you grant it explicitly for a geo-tag feature, which is not enabled in v0.1), advertising identifiers, biometric data, financial information.</p>
+
+  <h2>3. How we use information</h2>
+  <ul>
+    <li>To provide the core app functionality: analyze your video, select clips, add effects and captions, render the final output, and publish it to the social platform you authorize.</li>
+    <li>To maintain your account and authenticate you across sessions.</li>
+    <li>To debug errors, measure performance, and improve the app.</li>
+    <li>To respond to your support requests and communicate important service updates.</li>
+  </ul>
+  <p>We do <strong>not</strong> sell your data. We do <strong>not</strong> use your uploaded videos to train third-party AI models outside the scope of producing your edit. We do <strong>not</strong> serve personalized advertising.</p>
+
+  <h2>4. How we share information</h2>
+  <p>We share information only with the following categories of service providers, and only to the extent necessary to deliver the app:</p>
+  <ul>
+    <li><strong>Google Cloud Platform / Firebase</strong> — authentication, database, storage, backend hosting.</li>
+    <li><strong>Google Gemini (generative AI)</strong> — for scene and content analysis of videos you submit.</li>
+    <li><strong>Shotstack</strong> — for video rendering; receives your edit specification and returns a rendered MP4.</li>
+    <li><strong>TikTok (only if you authorize it)</strong> — receives the edited video you explicitly choose to publish, along with the caption and hashtags you review.</li>
+    <li><strong>Sentry</strong> — error and performance monitoring.</li>
+  </ul>
+  <p>We do not share your personal information with any third party for marketing purposes.</p>
+
+  <h2>5. Your choices and rights</h2>
+  <ul>
+    <li><strong>Access, correction, deletion.</strong> Email us at jaykaymusic@gmail.com to request access to, correction of, or deletion of your personal information. We will respond within 30 days.</li>
+    <li><strong>Account deletion.</strong> You can delete your account from the app's Settings screen. All associated videos, metadata, and tokens are deleted within 30 days.</li>
+    <li><strong>Platform disconnect.</strong> You can revoke the app's access to your TikTok account at any time, either from within the app or from TikTok's connected-apps settings.</li>
+    <li><strong>California, EEA, and UK residents.</strong> You have additional rights under the CCPA, GDPR, and UK GDPR respectively, including the right to opt out of data sales (we do not sell data), to object to processing, and to data portability. Contact us to exercise these rights.</li>
+  </ul>
+
+  <h2>6. Data retention</h2>
+  <p>Uploaded videos and their derived metadata are deleted 7 days after job completion. Account information is retained for the life of your account; deleted within 30 days of account closure. Anonymized diagnostic data is retained for up to 90 days.</p>
+
+  <h2>7. Children</h2>
+  <p>Viral Camera is intended for users aged 18 and older. We do not knowingly collect information from anyone under 13. If you believe a minor has provided us information, contact us and we will delete it.</p>
+
+  <h2>8. Security</h2>
+  <p>We use TLS in transit and encryption at rest for all sensitive data. Platform OAuth tokens are encrypted with per-user keys. Access to production systems is restricted to authorized personnel and is logged.</p>
+
+  <h2>9. International transfers</h2>
+  <p>Our servers are located in the United States (Google Cloud). By using the app, you consent to the transfer of your information to the United States. For EEA and UK users, we rely on standard contractual clauses where applicable.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>We may update this policy from time to time. Material changes will be communicated via in-app notice and via email to the address on file. The effective date above reflects the most recent revision.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions, concerns, or requests: <a href="mailto:jaykaymusic@gmail.com">jaykaymusic@gmail.com</a></p>
+
+  <a class="footer-link" href="./index.html">← Back to Legal</a>
+</body>
+</html>
